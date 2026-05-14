@@ -169,18 +169,6 @@ Before storing user data in MongoDB, the password is encrypted using bcryptjs ha
 
 ---
 
-# Sample Registered Users
-
-The following users were also registered and stored in MongoDB for testing:
-
-* Nandu
-* Nandini
-* Priyanka
-* Hrishi Teja
-* Kireety
-* Yashawini
-* Akshith
-
 Each user was stored along with:
 
 * Email ID
